@@ -14,5 +14,3 @@ Every breed attempt may not be a success (25% chance to fail). Upon the first su
 * or the mom’s heat time continues without interrupting, allowing more breeding attempts until either 6 total kittens are rolled, her heat timer ends naturally, or the 25% chance each time her heat ends early returns true.
 
 Once the kittens are born they will follow the closest adult cat (plans are to fix this so they follow their mother). Kittens will inherit their mother’s tame status and owner.
-
-Currently there are inconsistencies with the breeding genetics, but it is planned to have 100% as genetically accurate as possible breedings.
