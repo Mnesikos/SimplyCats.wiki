@@ -1,3 +1,5 @@
+**Getting Started**
+
 The very first thing you want to do is craft yourself a pet carrier or two... or more! Pet carriers will not break and do not stack, but they will only hold one pet at a time so make sure you have plenty to bring your adopted cats home in! Cats do not follow you by themselves, so these pet carriers will keep you sane trying to get home from a village.
 
 Now you can set out on your mission to find these adoptable cuties! In almost every village, you will find a new structure that we will call the Pet Shelter. With this new building comes a new villager as well! You can easily tell them apart by their cute yellow smock with a golden paw print on the front.
