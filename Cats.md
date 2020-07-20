@@ -1,3 +1,7 @@
+### Simply Cats uses real life genetics to bring you thousands of variation into your minecraft home!
+
+> > > ![](https://i.imgur.com/70uENbA.gif)
+
 The cats spawned from a villager-bought carrier will be tamed, told to sit, and have their home point set to where you release them.
 
 All cats who are not sitting will aimlessly wander around. Make sure you **set their home point** or you might lose them! See [Treat Bag](https://github.com/Mnesikos/SimplyCats/wiki/Treat-Bag).
