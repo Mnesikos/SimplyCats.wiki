@@ -10,6 +10,7 @@
 * [Catnip](https://github.com/Mnesikos/SimplyCats/wiki/Catnip)
 * [Laser Pointer](https://github.com/Mnesikos/SimplyCats/wiki/Laser-Pointer)
 * [Pet Carrier](https://github.com/Mnesikos/SimplyCats/wiki/Pet-Carrier)
+* [Sterilization Potion](https://github.com/Mnesikos/SimplyCats/wiki/Sterilization-Potion)
 * [Treat Bag](https://github.com/Mnesikos/SimplyCats/wiki/Treat-Bag)
 
 **Blocks**
