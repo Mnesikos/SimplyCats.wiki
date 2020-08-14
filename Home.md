@@ -8,10 +8,10 @@ Now you can set out on your mission to find these adoptable cuties! In almost ev
 
 This villager has extra special trades for you that will cost a certain number of raw fish or bones! Cats from the villager trade are never spayed/neutered, so they will breed if given the opportunity to. Remember, the carrier these pets come from are only temporary and will disappear once you release the pet inside.
 
-![](https://i.imgur.com/Irvosb8.png)
+![](https://i.imgur.com/JBUMWdB.png)
 
 There are also a few shelter pets inside! 1-3 dogs and 1-3 cats, all available for adoption with this mod's adoption certificate. Crafted with one paper and one ink sac, you can use it on the cat or dog you'd like to adopt! Shelter pets are always spayed/neutered, which means they cannot breed.
 
 ![](https://media.giphy.com/media/H6cjkLLYcKrX68EFYD/giphy.gif)
 
-Congratulations! That's all there is to it. Now be sure to the other pages of this wiki for special item uses to get more information about your cats, and the most important section: [breeding](https://github.com/Mnesikos/SimplyCats/wiki/Breeding)!
+Congratulations! That's all there is to it. Be sure to read the other pages of this wiki for special item uses to get more information about your cats, and the most important section: [breeding](https://github.com/Mnesikos/SimplyCats/wiki/Breeding)!
