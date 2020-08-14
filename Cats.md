@@ -11,7 +11,5 @@ All cats who are not sitting will aimlessly wander around. Make sure you **set t
 **Cats have attack AI!** They will not attack anything that is tamed. You can disable the AI altogether, their list of prey is also completely configurable. By default, their prey consists of; vanilla bats, parrots, chicken, and rabbits; as well as rats from Rats mod, and several animals from other mods such as ZAWA, the Birdwatching Mod, Exotic Birds, and Animania. However, even if the prey list contains SC cats or mobs, they will not be considered prey.
 
 **Vanilla items**, sneak + right click to use:
-* Blaze Powder: this item will half a cat's timer for each use.
+* Blaze Powder: this item will half an adult cat's timer for each use, and grow your kittens.
 * Bone: use on a pregnant female cat to know how many kittens she will have.
-* Shears: spays or neuters your cats, this is irreversible.
-* Stick: use on any cat to know their sex, timers, and heat status.
