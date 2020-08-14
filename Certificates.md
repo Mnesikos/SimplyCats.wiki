@@ -1,7 +1,5 @@
 **Right click** with an Adoption Certificate on an untamed cat or wolf to tame and adopt them as your own! **Right click** with a Release Certificate on one of your tamed animals to set them as untamed- very useful for trading pets.
 
-These items do not stack (this may change).
-
 ***
 
 ### Recipe
