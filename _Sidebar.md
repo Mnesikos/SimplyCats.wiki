@@ -3,7 +3,7 @@
 **Cats**
 * [Basics](https://github.com/Mnesikos/SimplyCats/wiki/Cats)
 * [Breeding](https://github.com/Mnesikos/SimplyCats/wiki/Breeding)
-* [Summon Command](https://github.com/Mnesikos/SimplyCats/wiki/SummonCommand)
+* [Summon Command](https://github.com/Mnesikos/SimplyCats/wiki/Summon-Command)
 
 **Items**
 * [Cat Book](https://github.com/Mnesikos/SimplyCats/wiki/Cat-Book)
