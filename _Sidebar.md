@@ -16,5 +16,7 @@
 
 **Blocks**
 * [Bowl](https://github.com/Mnesikos/SimplyCats/wiki/Bowl)
+* [Cat Tree](https://github.com/Mnesikos/SimplyCats/wiki/Cat-Tree-Pieces)
 * [Litter Box](https://github.com/Mnesikos/SimplyCats/wiki/Litter-Box)
 * [Scratching Post](https://github.com/Mnesikos/SimplyCats/wiki/Scratching-Post)
+* [Window Perch](https://github.com/Mnesikos/SimplyCats/wiki/Window-Perch)
