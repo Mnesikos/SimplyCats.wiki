@@ -6,7 +6,7 @@ Now you can set out on your mission to find these adoptable cuties! In almost ev
 
 <!-- ![](shelteroutsidegif)![](shelterworkerimage) -->
 
-This villager has several extra special trades for you. To access the cat or dog trades, you will first have to unlock level 3 trades with the shelter worker; then, it will cost a certain number of raw fish or bones, respectfully! Cats from the villager trade are never spayed/neutered, so they will breed if given the opportunity to. Remember, the carrier these pets come from are only temporary and will disappear once you release the pet inside.
+This villager has several extra special trades for you. To access the cat or dog trades, you will first have to unlock level 2 trades with the shelter worker; then, it will cost a certain number of raw fish or bones, respectfully! Cats from the villager trade are never spayed/neutered, so they will breed if given the opportunity to. Remember, the carrier these pets come from are only temporary and will disappear once you release the pet inside.
 
 <!-- ![](tradeimage) -->
 
