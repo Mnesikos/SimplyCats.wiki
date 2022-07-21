@@ -1,6 +1,8 @@
-## Welcome to the Simply Cats official wiki!
+# Welcome!
 
-### Getting started
+This is the **Simply Cats** official wiki, run and maintained by Mnesikos. If you can't find something you're looking for, [join my discord](https://discord.gg/8gRHcgJ) and someone should be able to help you there!
+
+## Getting started
 
 **The following images represent the 1.16.5 version of Simply Cats.**
 
