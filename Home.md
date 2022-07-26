@@ -12,17 +12,13 @@ Now you can set out on your mission to find these adoptable cuties! In almost ev
 
 ![](https://i.imgur.com/44BPqUB.gif)![](https://i.imgur.com/VYQjOs3.gif)
 
-This villager has several extra special trades for you that will cost a certain number of raw fish or bones!
-
-**(1.16.5)** To access the cat or dog trades, you will first have to unlock level 2 trades with the shelter worker. There will be 2 new trades, randomly chosen between 4 sterilization potions, a cat carrier, or a dog carrier!
+This villager has several extra special trades for you that will cost a certain number of raw fish or bones! **1.16.5:** To access the cat or dog trades, you will first have to unlock level 2 trades with the shelter worker.
 
 Cats from the villager trade are never spayed/neutered, so they will breed if given the opportunity to. Remember, the carrier these pets come from are only temporary and will disappear once you release the pet inside.
 
 ![](https://i.imgur.com/BbYF6M5.png)
 
-**(1.12.2)** There are also a few shelter pets inside! 1-3 dogs and 1-3 cats, all available for adoption with this mod's adoption certificate. Crafted with one paper and one ink sac, you can use it on the cat or dog you'd like to adopt! Shelter pets are always spayed/neutered, which means they cannot breed.
-
-**(1.16.5)** As of the latest version, cats and dogs do not spawn in the shelter! Cats also do not yet replace vanilla cats spawning in villages. The only way to get a cat from this mod is to trade for them.
+There are also a few shelter pets inside! 1-3 dogs and 1-3 cats, all available for adoption with this mod's adoption certificate. Crafted with one paper and one ink sac, you can use it on the cat or dog you'd like to adopt! Shelter pets are always spayed/neutered, which means they cannot breed.
 
 <!-- ![](https://media.giphy.com/media/H6cjkLLYcKrX68EFYD/giphy.gif) -->
 
