@@ -11,7 +11,7 @@
 ***
 
 ### **List of tags and their options**
-_choose any two alleles listed for their tag and separate them with a dash. Examples: `B-b`, `d-d`, `A-A`, `Mc-mc`_
+_Choose any two alleles listed for their tag and separate them with a dash. This format is required to avoid issues! Examples: `B-b`, `d-d`, `A-A`, `Mc-mc`_
 
 **EyeColor: `copper`, `gold`, `hazel`, `green`, `blue`, `albino_blue`, `albino_red`**
 
