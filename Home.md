@@ -4,7 +4,7 @@ This is the **Simply Cats** official wiki, run and maintained by Mnesikos. If yo
 
 ## Getting started
 
-**The following images represent the 1.16.5 version of Simply Cats.**
+**The following images represent the 1.16.5+ versions of Simply Cats.**
 
 The very first thing you want to do is craft yourself a pet carrier or two... or more! Pet carriers will not break and do not stack, but they will only hold one pet at a time so make sure you have plenty to bring your adopted cats home in! Cats do not follow you by themselves, so these pet carriers will keep you sane trying to get home from a village.
 
