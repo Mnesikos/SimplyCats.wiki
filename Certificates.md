@@ -3,7 +3,9 @@
 ***
 
 ### Recipe
-Adoption Certificate, shapeless recipe: 1 paper, 1 ink sac OR 1 Release Certificate
+Adoption Certificate, shapeless recipe: **1 paper, 1 black dye*** OR 1 Release Certificate
+
+_*used an ink sac in versions before black dye was added_
 
 ![](https://i.imgur.com/q5lXVst.png) ![](https://i.imgur.com/NkqoVWZ.png)
 
