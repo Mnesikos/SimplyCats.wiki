@@ -17,7 +17,7 @@ _Choose any two alleles listed for their tag and separate them with a dash. This
 
 
 **FurLength: `L`, `l`**
-> L is dominant and will always give shorthair, only l-l will give longhair cats. (Not visual ingame atm.)
+> L is dominant and will always give shorthair, only l-l will give longhair cats.
 
 
 **Eumelanin: `B`, `b`, `b1`**
@@ -33,7 +33,7 @@ _Choose any two alleles listed for their tag and separate them with a dash. This
 
 
 **DiuteMod: `Dm`, `dm`**
-> Dm is dominant and only effects the color of cats who are homozygous dilute (d-d), this gene will caramelize their colors (not visual ingame atm). dm-dm will not effect any colors.
+> Dm is dominant and only effects the color of cats who are homozygous dilute (d-d), this gene will caramelize their colors. dm-dm will not effect any colors.
 
 
 **Agouti: `A`, `a`**
